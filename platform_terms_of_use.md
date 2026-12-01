@@ -1,3 +1,7 @@
+---
+redirect_to: https://cleancounts.org/terms
+---
+
 Terms of Use
 ============
 
