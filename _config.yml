@@ -20,11 +20,14 @@
 
 title: MRETS
 description: "Help Articles"
-baseurl: "" # the subpath of your site, e.g. /blog
+baseurl: "/Help" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 tipue_search_active: true
 # Build settings
 theme: jekyll-theme-slate
+
+plugins:
+  - jekyll-redirect-from
 
 tipue_search:
   include:
@@ -38,6 +41,14 @@ tipue_search:
 # Excluded items can be processed by explicitly listing the directories or
 # their entries' file path in the `include:` list.
 #
+exclude:
+  - helpscout-sync/
+  - HELPSCOUT_SYNC_DOCUMENTATION.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
+
 # exclude:
 #   - .sass-cache/
 #   - .jekyll-cache/
